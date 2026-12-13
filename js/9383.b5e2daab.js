@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis["webpackChunkfrontend_base"])?globalThis["webpackChunkfrontend_base"]:globalThis["webpackChunkfrontend_base"]=[]).push([[9383],{9383(r,a,e){e.r(a),e.d(a,{default:()=>o});var n=e(61758);function s(r,a){return(0,n.uX)(),(0,n.CE)("div")}var b=e(12807);const t={},u=(0,b.A)(t,[["render",s]]),o=u}}]);

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="600" height="480">
+  <title>Texto del logo — Eslogan aquí</title>
+  <rect width="600" height="480" fill="#fffdf4"/>
+  <g fill="none" stroke="#241f20" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-width="8">
+      <circle cx="300" cy="201" r="83.4"/>
+      <path d="M213 155a38.5 38.5 0 0 1 60.5-47Z M386 155a38.5 38.5 0 0 0-60.5-47Z"/>
+      <path d="M231 203Q281 204 300 251Q319 204 369 203M205 221Q265 214 300 254Q335 214 394 221"/>
+      <path fill="#fffdf4" d="M192.5 239Q249 226 300 255Q346 227 404 237L408 261Q361 248 312 261C311 274 288 273 288 261Q243 248 191.5 261Z"/>
+    </g>
+    <path stroke-width="5" d="M299.5 130V142.5"/>
+    <g stroke="none" fill="#241f20">
+      <ellipse cx="216.5" cy="98.5" rx="14" ry="7" transform="rotate(-39 216.5 98.5)"/>
+      <ellipse cx="382" cy="98.5" rx="14" ry="7" transform="rotate(39 382 98.5)"/>
+      <circle cx="300" cy="201" r="6.5"/>
+      <path d="M300 204L265 158 263 143 275 152 302 201 337 178 352 177 341 189Z"/>
+    </g>
+    <g stroke-width="8.6">
+      <path id="t" d="M61 314.5H87M74 315V348"/>
+      <path id="e" d="M121 314.5H100V347.5H121M100 331H119"/>
+      <path d="M133 314L155 348M155 314L133 348"/>
+      <use href="#t" x="104"/>
+      <rect id="o" x="201" y="314" width="31" height="34" rx="15"/>
+      <path d="M260.5 347.5V314.5H270C293 314.5 293 347.5 270 347.5Z"/>
+      <use href="#e" x="202"/>
+      <path id="l" d="M338 314V347.5H357"/>
+      <use href="#l" x="48"/>
+      <use href="#o" x="217"/>
+      <path d="M497 319C484 308 463 315 463 331C463 353 496 355 496 332H485"/>
+      <use href="#o" x="302"/>
+    </g>
+    <g stroke-width="3.5">
+      <path id="small-e" d="M175 369H166.5V384H175M167 376H174"/>
+      <path id="s" d="M198 370Q189 366 189 373C189 377 198 376 198 380Q198 387 189 383"/>
+      <path d="M213 369V384H221"/>
+      <circle cx="241" cy="376.5" r="7.7"/>
+      <path d="M276 371A7.7 7.7 0 1 0 277 377H272"/>
+      <path id="a" d="M290 384L296 369H297L303 384M292 380H301"/>
+      <path d="M317 384V369L328 384V369"/>
+      <use href="#a" x="68"/>
+      <circle cx="392" cy="376.5" r="7.7"/>
+      <path d="M394 384L399 386M414 369V379C414 386 425 386 425 379V369M439 369V384M439 365L442 362"/>
+    </g>
+  </g>
+</svg>
